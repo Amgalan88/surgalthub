@@ -3,7 +3,7 @@ import type { Profile } from "@/lib/types";
 /** Everything the access check needs — satisfied by both Lesson and LessonOutline. */
 type AccessibleLesson = { is_free_preview: boolean };
 
-export const PREMIUM_PRICE_MNT = 120_000;
+export const PREMIUM_PRICE_MNT = 700_000;
 export const PREMIUM_DURATION_MONTHS = 6;
 
 export const PAYMENT_INFO = {
